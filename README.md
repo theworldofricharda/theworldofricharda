@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/profile.jpg" width="180" alt="Akintomide Richard Fadeyi" />
-
 # Hi, I'm Richard 👋
 
 ### IT Administrator moving into Cybersecurity · SOC Analyst in training
