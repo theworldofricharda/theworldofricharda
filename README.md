@@ -66,7 +66,7 @@ timeline
 **🛡️ Security operations**
 
 ![KQL](https://img.shields.io/badge/KQL-Kusto%20Query%20Language-0078D4?style=flat-square)
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
+![Splunk](https://img.shields.io/badge/Splunk-65A637?style=flat-square&logo=splunk&logoColor=white)
 ![Wazuh](https://img.shields.io/badge/Wazuh-SIEM-3C8DBC?style=flat-square)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
 ![Nessus](https://img.shields.io/badge/Nessus-00C176?style=flat-square)
