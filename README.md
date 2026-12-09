@@ -6,7 +6,7 @@
 
 **Akintomide Richard Fadeyi** · 📍 Lublin, Poland · Open to roles in Poland and remote
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akintomide-fadeyi-80482b210)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akintomide-fadeyi)
 [![KC7](https://img.shields.io/badge/KC7-Profile-2ea44f?style=for-the-badge)](https://kc7cyber.com/profile/e7dab633)
 [![Security+](https://img.shields.io/badge/CompTIA%20Security%2B-Exam%20Jan%202027-C8202F?style=for-the-badge)](#-certifications-and-training)
 
@@ -113,6 +113,6 @@ flowchart LR
 
 <div align="center">
 
-**Thanks for visiting.** The fastest way to reach me is on [LinkedIn](https://www.linkedin.com/in/akintomide-fadeyi-80482b210).
+**Thanks for visiting.** The fastest way to reach me is on [LinkedIn](https://www.linkedin.com/in/akintomide-fadeyi).
 
 </div>
